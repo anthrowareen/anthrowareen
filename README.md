@@ -1,7 +1,7 @@
 
 <h2>
   Hey, I'm AnthroWareen 👋
-  <img src="./image-svg" width="65" height="60" align="bottom" alt="Clawd coding">
+  <img src="./clawd-coding.svg" width="65" height="60" align="bottom" alt="Clawd coding">
 </h2>
 
 Student at **Royal University of Phnom Penh**, majoring in Computer Science.
