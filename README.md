@@ -1,7 +1,7 @@
 
 <h2>
   Hey, I'm AnthroWareen 👋
-  <img src="./clawd-coding.svg" width="100" height="100" align="bottom" alt="Clawd coding">
+  <img src="./clawd-coding.svg" width="100" align="bottom" alt="Clawd coding">
 </h2>
 
 Student at **Royal University of Phnom Penh**, majoring in Computer Science.
@@ -29,6 +29,7 @@ I'm an aspiring Web Developer who enjoys building responsive websites and web ap
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Database & Tools**
 
