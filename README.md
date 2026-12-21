@@ -1,17 +1,15 @@
 
 <h2>
-  Hey, I'm AnthroWareen 
-  <img src="./clawd-coding.svg" width="100" align="bottom" alt="Clawd coding">
+  Hey, I'm AnthroWareen 👋
+  <img src="./clawd-coding.svg" width="100" height="88" align="middle" alt="Clawd coding">
 </h2>
 
-Student at **Royal University of Phnom Penh**, majoring in Computer Science.
-
-I'm an aspiring Web Developer who enjoys building responsive websites and web applications. I like learning new technologies, solving problems, and turning ideas into practical projects.
+Computer Science student at **Royal University of Phnom Penh**. I'm an aspiring Web Developer who enjoys building websites, experimenting with new technologies, and learning how things work behind the scenes.
 
 ### $\color{#FFC40C}{\textbf{\textsf{What I work on}}}$
 
 - **Web Development** &mdash; Building responsive websites and web applications
-- **Personal Projects** &mdash; Developing practical projects to improve my programming skills
+- **Personal Projects** &mdash; Creating practical projects to improve my programming skills
 - **Continuous Learning** &mdash; Exploring backend development, APIs, and database management
 
 ### $\color{#FFC40C}{\textbf{\textsf{Tech stack}}}$
@@ -31,10 +29,13 @@ I'm an aspiring Web Developer who enjoys building responsive websites and web ap
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-**Database & Tools**
+**Databases & Platforms**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+**Development Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
