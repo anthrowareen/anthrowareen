@@ -1,6 +1,6 @@
-![Uploading image.png…]()
 
-# Hi, I am AnthroWareen👋
+
+# Hi, I am AnthroWareen
 
 🎓 Third-year Computer Science student at Royal University of Phnom Penh.
 
