@@ -1,6 +1,6 @@
 
 <h2>
-  Hey, I'm AnthroWareen 👋
+  Hey, I'm AnthroWareen 
   <img src="./clawd-coding.svg" width="100" height="88" align="middle" alt="Clawd coding">
 </h2>
 
